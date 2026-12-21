@@ -25,7 +25,7 @@ I build retrieval systems and AI agents, fine-tune open-source language models, 
 ## 💼 Experience
 
 ### AI Software Engineer · CompanyDNA AI
-*June 2024 – June 2026 · Austin, TX, USA*
+*June 2024 · Austin, TX, USA*
 
 - Built and deployed **retrieval-augmented generation (RAG)** pipelines with FAISS. Tuned retrieval and embeddings to improve response quality and consistency.
 - Fine-tuned **Mistral, DeepSeek, Qwen, and Llama** using LoRA and QLoRA with PEFT. Automated comparisons of accuracy, precision, latency, and context handling.
@@ -62,7 +62,7 @@ Turkish Aerospace Industries, *LIFT UP Industry-Focused Undergraduate Study Comp
 
 **Balıkesir University** · Balıkesir, Türkiye
 
-- **B.Sc. in Computer Engineering** · September 2020 – June 2024
-- Undergraduate studies in Electrical and Electronics Engineering (degree not completed)
+- **B.Sc. in Computer Engineering**
+- **B.Sc. in Electrical and Electronics Engineering**
 
 **Languages** · Professional proficiency in English and Turkish
