@@ -34,7 +34,7 @@ I build retrieval systems and AI agents, fine-tune open-source language models, 
 - Increased the number of third-party integrations by **about 300%** through a platform supporting **100+ external applications**.
 
 ### AI & Computer Vision Researcher · Turkish Aerospace Industries
-*October 2023 – June 2024 · Ankara, Türkiye*
+*October 2023 · Ankara, Türkiye*
 
 - Built a real-time **YOLO** pipeline to detect wildlife in UAV footage using images annotated with Roboflow and LabelImg.
 - Designed a geometric projection algorithm to locate animals inside and outside the camera’s field of view. Estimated GPS positions from UAV telemetry using the Haversine formula.
@@ -57,12 +57,3 @@ Turkish Aerospace Industries, *LIFT UP Industry-Focused Undergraduate Study Comp
 | **Embedded systems** | Embedded C, Arduino, DC and servo motor control, sensors, actuators, Kalman filtering, oscilloscopes, logic analyzers |
 | **Cloud & development** | AWS (S3, Lambda, Step Functions), CI/CD, Git, GitLab, Bash, Agile, Scrum |
 | **Image generation** | AUTOMATIC1111, ControlNet, AnimateDiff |
-
-## 🎓 Education
-
-**Balıkesir University** · Balıkesir, Türkiye
-
-- **B.Sc. in Computer Engineering**
-- **B.Sc. in Electrical and Electronics Engineering**
-
-**Languages** · Professional proficiency in English and Turkish
